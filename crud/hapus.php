@@ -1,0 +1,14 @@
+<?php
+session_start();
+include "koneksi.php";
+
+if (!isset($_SESSION['login'])) {
+    header("Location: login.php");
+    exit;
+}
+
+$id = (int) $_GET['id'];
+mysqli_query($koneksi, "DELETE FROM siswa WHERE id=$id");
+header("Location: dashboard.php");
+exit;
+?>

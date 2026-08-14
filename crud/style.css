@@ -1,0 +1,95 @@
+/* ===== CSS SEDERHANA - 2 WARNA SAJA ===== */
+* { box-sizing: border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  color: #2c3e50;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.box {
+  border: 2px solid #2c3e50;
+  border-radius: 8px;
+  padding: 25px;
+  width: 100%;
+  max-width: 800px;
+}
+
+h2 {
+  margin-top: 0;
+  border-bottom: 2px solid #2c3e50;
+  padding-bottom: 10px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin: 6px 0;
+  border: 1px solid #2c3e50;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #2c3e50;
+}
+
+button, .btn {
+  background: #2c3e50;
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+button:hover, .btn:hover {
+  background: #1a252f;
+}
+
+.form-inline {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+.form-inline input { flex: 1; min-width: 120px; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #2c3e50;
+  padding: 8px;
+  text-align: left;
+  font-size: 14px;
+}
+
+th {
+  background: #2c3e50;
+  color: #ffffff;
+}
+
+.pesan {
+  color: #2c3e50;
+  font-weight: bold;
+  font-size: 13px;
+  min-height: 18px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #2c3e50;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
